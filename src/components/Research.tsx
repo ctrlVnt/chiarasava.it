@@ -47,15 +47,15 @@ const Research = () => {
 
 
   const publications = [  {
-      title: "The derivator of a dg-category",
+      title: "The derivator of a pretriangulated dg-category",
       authors: [
         { name: "F. Genovese", link: "https://fgenovese1987.github.io/" },
         { name: "C. Sava", link: "#" },
         { name: "with an appendix by J. Šťovíček", link: "https://www.karlin.mff.cuni.cz/~stovicek/index.php/en/homepage" }
       ],
-      journal: "Accepted for publication in the Journal of Pure and Applied Algebra",
+      journal: "Journal of Pure and Applied Algebra, Volume 230, Issue 11, 108417, ISSN 0022-4049",
       year: "(2026)",
-      link: "https://arxiv.org/abs/2508.02612"
+      link: "https://www.sciencedirect.com/science/article/pii/S0022404926002483?dgcid=author"
     },
     {
       title: "Derivations as algebras",
@@ -63,7 +63,7 @@ const Research = () => {
         { name: "J.S. Pacaud Lemay", link: "https://sites.google.com/view/jspl-personal-webpage/" },
         { name: "C. Sava", link: "#" }
       ],
-      journal: "J. London Math. Soc., 114: e70650.",
+      journal: "J. London Math. Soc., 114: e70650",
       year: "(2026)",
       link: "https://doi.org/10.1112/jlms.70650"
     },
