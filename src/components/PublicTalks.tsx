@@ -12,7 +12,15 @@ const PublicTalks = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const upcomingTalks = [ 
+  const upcomingTalks = [ {
+    title: "Derivations as Algebras",
+    event: "Representation Theory Seminar",
+    date: "Tue Dec 1 2026",
+    location: "Laboratoire de Mathématiques de Versailles",
+    audience: "Researchers & Academics",
+    description: "Tuesday 1 December 2026",
+    link: "https://lmv.math.cnrs.fr/evenenement/ag-chiara-sava-universita-degli-studi-di-milano-statale/"
+  }
  
 ];
 
