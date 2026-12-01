@@ -12,19 +12,21 @@ const PublicTalks = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const upcomingTalks = [ {
+  const upcomingTalks = [ 
+ 
+];
+
+const pastTalks = [ {
     title: "Derivations as Algebras",
-    event: "Representation Theory Seminar",
+    event: "Séminaire AG",
     date: "Tue Dec 1 2026",
     location: "Laboratoire de Mathématiques de Versailles",
     audience: "Researchers & Academics",
     description: "Tuesday 1 December 2026",
     link: "https://lmv.math.cnrs.fr/evenenement/ag-chiara-sava-universita-degli-studi-di-milano-statale/"
-  }
- 
-];
-
-const pastTalks = [ {
+  },
+  
+{
     title: "The derivator of a pretriangulated dg-category",
     event: "Workshop and International Conference on Representations of algebras, ICRA 2026",
     date: "Mon Jun 29 2026",
