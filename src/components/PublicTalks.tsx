@@ -16,7 +16,7 @@ const PublicTalks = () => {
     title: "The derivator of a pretriangulated dg-category",
     event: "MAlgA Seminar",
     date: "Wed Dec 16 2026",
-    location: "Università degli Studi Verona",
+    location: "Università degli Studi di Verona",
     audience: "Researchers & Academics",
     description: "Wednesday 16 December 2026",
     link: "https://www.malga.art/seminar/"
