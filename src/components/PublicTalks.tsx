@@ -16,12 +16,22 @@ const PublicTalks = () => {
     title: "The derivator of a pretriangulated dg-category",
     event: "MAlgA Seminar",
     date: "Wed Dec 16 2026",
-    location: "University of Verona",
+    location: "Università degli Studi Verona",
     audience: "Researchers & Academics",
     description: "Wednesday 16 December 2026",
     link: "https://www.malga.art/seminar/"
+  },
+
+                         {
+    title: "Derivations as Algebras",
+    event: "7th ItaCa Workshop",
+    date: "Tue Dec 22 2026",
+    location: "Università degli Studi di Firenze",
+    audience: "Researchers & Academics",
+    description: "Tuesday 22 December 2026",
+    link: "https://progetto-itaca.github.io/ItaCa-26/programme/"
   }
- 
+                          
 ];
 
 const pastTalks = [ {
