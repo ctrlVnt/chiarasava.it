@@ -12,7 +12,15 @@ const PublicTalks = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const upcomingTalks = [ 
+  const upcomingTalks = [ {
+    title: "The derivator of a pretriangulated dg-category",
+    event: "MAlgA Seminar",
+    date: "Wed Dec 16 2026",
+    location: "University of Verona",
+    audience: "Researchers & Academics",
+    description: "Wednesday 16 December 2026",
+    link: "https://www.malga.art/seminar/"
+  }
  
 ];
 
